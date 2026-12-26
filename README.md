@@ -1,8 +1,8 @@
 # Machine learning desde cero
 
-Estoy aprendiendo machine learning y acá guardo el camino:
-primero hago cada cosa a mano, para entenderla, y después
-uso la biblioteca.
+Una ruta práctica y en español para entender machine learning
+por dentro: cada tema se resuelve primero a mano, y después
+con las bibliotecas que se usan en la industria.
 
 ## Los notebooks
 
