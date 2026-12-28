@@ -11,8 +11,10 @@ con las bibliotecas que se usan en la industria.
 | 00 | [Primer paso](00_primer_paso.ipynb) | Cómo una neurona se corrige, vuelta por vuelta |
 | 01 | [Neurona taxi](01_neurona_taxi.ipynb) | Descubre sola la tarifa de un taxi con dos viajes |
 | 02 | [Regresión heladería](02_regresion_heladeria.ipynb) | Predice ventas de helado según la temperatura |
-| 03 | [Ajuste de lr](03_ajuste_lr.ipynb) | Prueba 10 tasas de aprendizaje y elige la mejor |
+| 03 | [Ajuste automático de lr](03_ajuste_automatico_Lr.ipynb) | Prueba 10 tasas de aprendizaje y elige la mejor |
 | 04 | [Heladería con scikit-learn](04_heladeria_sklearn.ipynb) | El mismo problema, resuelto con una biblioteca |
+
+La serie sigue creciendo.
 
 ## Cómo verlos
 
@@ -21,4 +23,4 @@ se abren en Google Colab: no hace falta instalar nada.
 
 ## Sobre mí
 
-Miguel Lattanzi. En X: [mike_lattanzi](https://x.com/mike_lattanzi)
+Mike Lattanzi. En X: [mike_lattanzi](https://x.com/mike_lattanzi)
